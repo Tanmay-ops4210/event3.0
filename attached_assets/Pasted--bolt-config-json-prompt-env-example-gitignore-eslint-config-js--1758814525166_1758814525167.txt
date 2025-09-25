@@ -1,0 +1,176 @@
+├── .bolt/
+│   ├── config.json
+│   └── prompt
+├── .env.example
+├── .gitignore
+├── eslint.config.js
+├── index.html
+├── package-lock.json
+├── package.json
+├── postcss.config.js
+├── src/
+│   ├── NewApp.tsx
+│   ├── components/
+│   │   ├── admin/
+│   │   │   ├── AdminDashboard.tsx
+│   │   │   ├── AdminLogin.tsx
+│   │   │   ├── AdminSecurityDashboard.tsx
+│   │   │   ├── ContentManagementPage.tsx
+│   │   │   ├── EventOversightPage.tsx
+│   │   │   └── UserManagementPage.tsx
+│   │   ├── attendee/
+│   │   │   ├── AgendaBuilderPage.tsx
+│   │   │   ├── AttendeeDashboard.tsx
+│   │   │   ├── AttendeeNavigation.tsx
+│   │   │   ├── AttendeeProfilePage.tsx
+│   │   │   ├── EventPage.tsx
+│   │   │   ├── ExpoHallPage.tsx
+│   │   │   ├── LiveEventPage.tsx
+│   │   │   ├── MyEventsPage.tsx
+│   │   │   ├── MyNetworkPage.tsx
+│   │   │   ├── NetworkingHubPage.tsx
+│   │   │   └── NotificationsPage.tsx
+│   │   ├── auth/
+│   │   │   ├── AuthModal.tsx
+│   │   │   ├── NewAuthModal.tsx
+│   │   │   ├── PasswordResetPage.tsx
+│   │   │   └── SimplePasswordReset.tsx
+│   │   ├── blog/
+│   │   │   ├── BlogArticle.tsx
+│   │   │   ├── BlogContainer.tsx
+│   │   │   ├── BlogList.tsx
+│   │   │   └── BlogPage.tsx
+│   │   ├── booking/
+│   │   │   ├── BookingFlow.tsx
+│   │   │   └── CalendarSelection.tsx
+│   │   ├── chart-styles.css
+│   │   ├── common/
+│   │   │   ├── EmailVerificationBanner.tsx
+│   │   │   ├── LoginPromptOverlay.tsx
+│   │   │   └── UpgradeModal.tsx
+│   │   ├── demo/
+│   │   │   └── HeaderDemo.tsx
+│   │   ├── events/
+│   │   │   ├── wizard-steps/
+│   │   │   │   ├── Step1_Requirements.tsx
+│   │   │   │   ├── Step2_Design.tsx
+│   │   │   │   ├── Step3_Implementation.tsx
+│   │   │   │   ├── Step4_Verification.tsx
+│   │   │   │   └── Step5_Maintenance.tsx
+│   │   │   ├── EventCard.tsx
+│   │   │   ├── EventCreationWizard.tsx
+│   │   │   ├── EventDetailPage.tsx
+│   │   │   ├── EventPaymentPage.tsx
+│   │   │   ├── EventPaymentSuccess.tsx
+│   │   │   └── EventsSection.tsx
+│   │   ├── layout/
+│   │   │   ├── AdminNavigation.tsx
+│   │   │   ├── AttendeeNavigation.tsx
+│   │   │   ├── Breadcrumbs.tsx
+│   │   │   ├── MainLayout.tsx
+│   │   │   ├── NewPublicNavigation.tsx
+│   │   │   ├── OrganizerNavigation.tsx
+│   │   │   └── PublicNavigation.tsx
+│   │   ├── navigation/
+│   │   │   ├── AuthDropdown.tsx
+│   │   │   └── ResponsiveHeader.tsx
+│   │   ├── organizer/
+│   │   │   ├── AgendaManagerPage.tsx
+│   │   │   ├── CreateEventPage.tsx
+│   │   │   ├── DiscountCodesPage.tsx
+│   │   │   ├── EventDataInputModal.tsx
+│   │   │   ├── EventSettingsPage.tsx
+│   │   │   ├── LandingCustomizerPage.tsx
+│   │   │   ├── MyEventsPage.tsx
+│   │   │   ├── OrganizerSettingsPage.tsx
+│   │   │   ├── RealAnalyticsPage.tsx
+│   │   │   ├── RealAttendeeManagementPage.tsx
+│   │   │   ├── RealEmailCampaignsPage.tsx
+│   │   │   ├── RealOrganizerDashboard.tsx
+│   │   │   ├── RealTicketingPage.tsx
+│   │   │   ├── SpeakerPortalPage.tsx
+│   │   │   ├── StaffRolesPage.tsx
+│   │   │   └── VenueManagerPage.tsx
+│   │   ├── pages/
+│   │   │   ├── AboutPage.tsx
+│   │   │   ├── BlogPageNew.tsx
+│   │   │   ├── ContactPage.tsx
+│   │   │   ├── ContactPageNew.tsx
+│   │   │   ├── EventDiscoveryPage.tsx
+│   │   │   ├── EventsPage.tsx
+│   │   │   ├── NewHomePage.tsx
+│   │   │   ├── OrganizerDirectoryPage.tsx
+│   │   │   ├── PressPage.tsx
+│   │   │   ├── PricingPage.tsx
+│   │   │   ├── PrivacyPage.tsx
+│   │   │   ├── ResourcesPage.tsx
+│   │   │   ├── SimplePricingPage.tsx
+│   │   │   ├── SpeakerDirectoryPage.tsx
+│   │   │   ├── SpeakerPage.tsx
+│   │   │   ├── SponsorDirectoryPage.tsx
+│   │   │   ├── TermsPage.tsx
+│   │   │   └── home.css
+│   │   ├── services/
+│   │   │   ├── event.ts
+│   │   │   └── eventService.ts
+│   │   ├── speakers/
+│   │   │   ├── SpeakerContainer.tsx
+│   │   │   ├── SpeakerDirectory.tsx
+│   │   │   ├── SpeakerDirectoryPage.tsx
+│   │   │   └── SpeakerProfile.tsx
+│   │   ├── AdminPanel.tsx
+│   │   ├── AuthModal.tsx
+│   │   ├── BlogSection.tsx
+│   │   ├── BottomSection.tsx
+│   │   ├── ContactSection.tsx
+│   │   ├── EnhancedChart.tsx
+│   │   ├── HeroSection.tsx
+│   │   ├── MapComponent.tsx
+│   │   ├── Navigation.tsx
+│   │   ├── ParallaxSection.tsx
+│   │   ├── PaymentPage.tsx
+│   │   ├── PaymentSuccess.tsx
+│   │   ├── PlanEventSection.tsx
+│   │   ├── ScheduleSection.tsx
+│   │   ├── SpeakersSection.tsx
+│   │   └── SponsorsPartnersPage.tsx
+│   ├── contexts/
+│   │   ├── AppContext.tsx
+│   │   └── NewAuthContext.tsx
+│   ├── lib/
+│   │   ├── adminAuthService.ts
+│   │   ├── dummyAdminAuth.ts
+│   │   ├── dummyAuth.ts
+│   │   ├── dummyDatabase.ts
+│   │   └── supabase.ts
+│   ├── services/
+│   │   ├── attendeeEventService.ts
+│   │   ├── blogService.ts
+│   │   ├── eventDetailService.ts
+│   │   ├── eventService.ts
+│   │   ├── organizerCrudService.ts
+│   │   ├── organizerEventService.ts
+│   │   ├── realEventService.ts
+│   │   └── speakerService.ts
+│   ├── styles/
+│   │   ├── admin-panel.css
+│   │   └── wave-animation.css
+│   ├── types/
+│   │   ├── attendeeEvent.ts
+│   │   ├── blog.ts
+│   │   ├── database.ts
+│   │   ├── event.ts
+│   │   ├── eventDetail.ts
+│   │   ├── eventFormData.ts
+│   │   ├── navigation.ts
+│   │   ├── organizerEvent.ts
+│   │   ├── speaker.ts
+│   │   └── user.ts
+│   ├── index.css
+│   ├── main.tsx
+│   └── vite-env.d.ts
+├── tailwind.config.js
+├── tsconfig.app.json
+├── tsconfig.json
+├── tsconfig.node.json
+└── vite.config.ts
